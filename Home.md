@@ -2,7 +2,6 @@ Welcome to the index2.html wiki!
 <!DOCTYPE html> 
 <html lang="en">
 <head>
-    <title>My favorite sport</title>
     </head> 
     <body> 
         <header>
